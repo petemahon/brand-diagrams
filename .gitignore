@@ -1,0 +1,18 @@
+# render scratch
+**/_PREVIEW-*
+**/*.render.html
+**/.edgeprof_*
+**/.chromium-cache/
+**/.chromium-path
+
+# real brand assets — keep proprietary logos/icon sets out of a public repo.
+# Ship only the neutral skeleton (assets/defs.svg, empty assets/logo.b64.txt).
+# Point brand-profile.json at a local copy of these instead.
+**/assets/logo.b64.txt
+!skills/draw/_pipeline/assets/logo.b64.txt
+brand-profile.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+node_modules/

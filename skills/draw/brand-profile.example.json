@@ -1,0 +1,56 @@
+{
+  "$schema": "./brand-profile.schema.json",
+  "brand": {
+    "name": "Acme",
+    "firstPartyLabel": "Acme-built",
+    "confidentialityKicker": "CONFIDENTIAL"
+  },
+  "palette": {
+    "pageBackground": "#EFF3F8",
+    "accentColor": "#2563EB",
+    "ink": "#0A1628",
+    "slate": "#64748B",
+    "primary": "#2563EB",
+    "secondary": "#0D9488",
+    "cardStroke": "#D8E0EC",
+    "zoneTints": [
+      { "fill": "#EAF1FD", "stroke": "#CBDDF8", "header": "#3B6FB0" },
+      { "fill": "#ECEBFB", "stroke": "#C9C7F0", "header": "#2563EB" },
+      { "fill": "#F1ECFA", "stroke": "#DCCFEF", "header": "#7C5CC9" },
+      { "fill": "#EEF1F6", "stroke": "#D5DCE8", "header": "#5B6B86" }
+    ]
+  },
+  "canvas": {
+    "background": "#EFF3F8",
+    "accentColor": "#2563EB",
+    "accentBarHeight": 6,
+    "mastheadHeight": 88,
+    "scale": 2
+  },
+  "assets": {
+    "defs": "_pipeline/assets/defs.svg",
+    "logo": "_pipeline/assets/logo.b64.txt",
+    "logoWidth": 172,
+    "logoHeight": 53
+  },
+  "firstPartyMark": {
+    "badgeSymbolId": "firstPartyBadge",
+    "accentColor": "#2563EB",
+    "accentBarWidth": 4
+  },
+  "connectorGrammarBox": [
+    { "key": "public",   "hex": "#EF4444", "style": "solid",  "meaning": "public / untrusted inbound traffic" },
+    { "key": "clean",    "hex": "#16A34A", "style": "solid",  "meaning": "clean / protected traffic" },
+    { "key": "control",  "hex": "#0097A7", "style": "solid",  "meaning": "control-plane orchestration / API" },
+    { "key": "endpoint", "hex": "#7C3AED", "style": "solid",  "meaning": "endpoint / device management" },
+    { "key": "data",     "hex": "#64748B", "style": "solid",  "doubleHeaded": true, "meaning": "data-store read/write" },
+    { "key": "external", "hex": "#D97706", "style": "dashed", "meaning": "external integrations / optional outbound" }
+  ],
+  "connectorGrammarSequence": [
+    { "key": "call",    "hex": "#0097A7", "style": "solid",  "meaning": "API call (forward request) / internal processing" },
+    { "key": "return",  "hex": "#16A34A", "style": "dashed", "meaning": "return / response" },
+    { "key": "db",      "hex": "#64748B", "style": "solid",  "meaning": "store / system read-write" },
+    { "key": "agentic", "hex": "#7C6FF0", "style": "solid",  "meaning": "agentic engine (plan -> tools -> interpret)" },
+    { "key": "stream",  "hex": "#D97706", "style": "dashed", "meaning": "SSE / live stream" }
+  ]
+}

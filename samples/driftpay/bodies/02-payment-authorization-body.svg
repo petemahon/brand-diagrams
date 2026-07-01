@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="720" viewBox="0 0 1100 720" font-family="Segoe UI, system-ui, sans-serif">
+  __DEFS__
+  <rect width="1100" height="720" fill="#F4F5FB"/>
+  <rect width="1100" height="6" fill="#5B5BD6"/>
+
+  <!-- masthead -->
+  <text class="conf" x="40" y="46">CONFIDENTIAL</text>
+  <text class="htitle" x="40" y="76">Driftpay — payment authorization flow</text>
+  <text class="hsub" x="40" y="98">Single-message charge: score, authorize with retry, post to ledger, respond</text>
+  <g transform="translate(914,42)"><use xlink:href="#wmMark" width="28" height="28"/><text class="wm" x="36" y="20">driftpay</text></g>
+
+  <!-- ===== lifelines ===== -->
+  <g stroke="#B7C4D6" stroke-width="1.4" stroke-dasharray="3 5">
+    <line x1="142" y1="184" x2="142" y2="606"/>
+    <line x1="346" y1="184" x2="346" y2="606"/>
+    <line x1="550" y1="184" x2="550" y2="606"/>
+    <line x1="754" y1="184" x2="754" y2="606"/>
+    <line x1="958" y1="184" x2="958" y2="606"/>
+  </g>
+
+  <!-- ===== participant header cards (indigo = Driftpay-built; slate = third-party) ===== -->
+  <g><rect x="57"  y="128" width="170" height="56" rx="10" fill="#4E5B73"/>
+     <use xlink:href="#ic-smartphone" x="71" y="146" width="18" height="18" style="color:#fff"/>
+     <text class="actt" x="97" y="152">Merchant app</text><text class="acts" x="97" y="168">iOS · Android SDK</text></g>
+  <g><rect x="261" y="128" width="170" height="56" rx="10" fill="#5B5BD6"/>
+     <use xlink:href="#ic-route" x="275" y="146" width="18" height="18" style="color:#fff"/>
+     <text class="actt" x="301" y="152">Orchestrator</text><text class="acts" x="301" y="168">Payments routing</text>
+     <use xlink:href="#firstPartyBadge" x="405" y="134" width="18" height="19"/></g>
+  <g><rect x="465" y="128" width="170" height="56" rx="10" fill="#4E5B73"/>
+     <use xlink:href="#ic-scan-search" x="479" y="146" width="18" height="18" style="color:#fff"/>
+     <text class="actt" x="505" y="152">Fraud scoring</text><text class="acts" x="505" y="168">Risk vendor</text></g>
+  <g><rect x="669" y="128" width="170" height="56" rx="10" fill="#4E5B73"/>
+     <use xlink:href="#ic-credit-card" x="683" y="146" width="18" height="18" style="color:#fff"/>
+     <text class="actt" x="709" y="152">PSP connector</text><text class="acts" x="709" y="168">Card networks</text></g>
+  <g><rect x="873" y="128" width="170" height="56" rx="10" fill="#5B5BD6"/>
+     <use xlink:href="#ic-cpu" x="887" y="146" width="18" height="18" style="color:#fff"/>
+     <text class="actt" x="913" y="152">Ledger engine</text><text class="acts" x="913" y="168">Double-entry</text>
+     <use xlink:href="#firstPartyBadge" x="1017" y="134" width="18" height="19"/></g>
+
+  <!-- ===== activation bars (indigo tint = first-party, cyan tint = third-party) ===== -->
+  <g stroke-width="1">
+    <rect x="137" y="190" width="10" height="398" rx="3" fill="#D6F2F6" stroke="#7FCAD6"/>
+    <rect x="341" y="210" width="10" height="375" rx="3" fill="#E7E9FB" stroke="#B7ACF1"/>
+    <rect x="545" y="255" width="10" height="60"  rx="3" fill="#D6F2F6" stroke="#7FCAD6"/>
+    <rect x="749" y="380" width="10" height="50"  rx="3" fill="#D6F2F6" stroke="#7FCAD6"/>
+    <rect x="953" y="475" width="10" height="60"  rx="3" fill="#E7E9FB" stroke="#B7ACF1"/>
+  </g>
+
+  <!-- ===== loop fragment (deep-indigo tab + white .tabt text, AA-safe) ===== -->
+  <rect x="320" y="356" width="484" height="86" rx="4" fill="none" stroke="#9AA3C4" stroke-width="1.2"/>
+  <path d="M320 356 h118 v14 l-8 8 H320 Z" fill="#3F3FA0"/>
+  <text class="tabt" x="329" y="371">loop [retry ≤ 3]</text>
+
+  <!-- ===== messages ===== -->
+  <path d="M147 210 H341" fill="none" stroke="#0891B2" stroke-width="2" marker-end="url(#aCyan)"/>
+  <path d="M351 260 H545" fill="none" stroke="#0891B2" stroke-width="2" marker-end="url(#aCyan)"/>
+  <path d="M545 310 H351" fill="none" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aGreen)"/>
+  <path d="M351 388 H749" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aAmber)"/>
+  <path d="M749 423 H351" fill="none" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aGreen)"/>
+  <path d="M351 483 H953" fill="none" stroke="#64748B" stroke-width="2" marker-end="url(#aSlate)"/>
+  <path d="M953 533 H351" fill="none" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aGreen)"/>
+  <path d="M341 583 H147" fill="none" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aGreen)"/>
+
+  <!-- ===== step badges ===== -->
+  <g><circle cx="170" cy="210" r="9" fill="#0891B2"/><text class="num" x="170" y="214" text-anchor="middle">1</text></g>
+  <g><circle cx="374" cy="260" r="9" fill="#0891B2"/><text class="num" x="374" y="264" text-anchor="middle">2</text></g>
+  <g><circle cx="524" cy="310" r="9" fill="#16A34A"/><text class="num" x="524" y="314" text-anchor="middle">3</text></g>
+  <g><circle cx="374" cy="388" r="9" fill="#D97706"/><text class="num" x="374" y="392" text-anchor="middle">4</text></g>
+  <g><circle cx="728" cy="423" r="9" fill="#16A34A"/><text class="num" x="728" y="427" text-anchor="middle">5</text></g>
+  <g><circle cx="374" cy="483" r="9" fill="#64748B"/><text class="num" x="374" y="487" text-anchor="middle">6</text></g>
+  <g><circle cx="932" cy="533" r="9" fill="#16A34A"/><text class="num" x="932" y="537" text-anchor="middle">7</text></g>
+  <g><circle cx="320" cy="583" r="9" fill="#16A34A"/><text class="num" x="320" y="587" text-anchor="middle">8</text></g>
+
+  <!-- ===== message labels ===== -->
+  <g transform="translate(202,191)"><rect width="86" height="17" rx="8" fill="#fff" stroke="#DDE1EE"/><text class="clab" x="43" y="12" text-anchor="middle">POST /charge</text></g>
+  <g transform="translate(410,241)"><rect width="76" height="17" rx="8" fill="#fff" stroke="#DDE1EE"/><text class="clab" x="38" y="12" text-anchor="middle">score(txn)</text></g>
+  <g transform="translate(412,291)"><rect width="72" height="17" rx="8" fill="#fff" stroke="#DDE1EE"/><text class="clab" x="36" y="12" text-anchor="middle">risk = low</text></g>
+  <g transform="translate(512,369)"><rect width="74" height="17" rx="8" fill="#fff" stroke="#DDE1EE"/><text class="clab" x="37" y="12" text-anchor="middle">authorize</text></g>
+  <g transform="translate(512,404)"><rect width="76" height="17" rx="8" fill="#fff" stroke="#DDE1EE"/><text class="clab" x="38" y="12" text-anchor="middle">approved</text></g>
+  <g transform="translate(610,464)"><rect width="84" height="17" rx="8" fill="#fff" stroke="#DDE1EE"/><text class="clab" x="42" y="12" text-anchor="middle">post entry</text></g>
+  <g transform="translate(608,514)"><rect width="88" height="17" rx="8" fill="#fff" stroke="#DDE1EE"/><text class="clab" x="44" y="12" text-anchor="middle">committed</text></g>
+  <g transform="translate(200,564)"><rect width="88" height="17" rx="8" fill="#fff" stroke="#DDE1EE"/><text class="clab" x="44" y="12" text-anchor="middle">201 created</text></g>
+
+  <!-- ===== legend ===== -->
+  <line x1="40"  y1="668" x2="74"  y2="668" stroke="#0891B2" stroke-width="2"/><text class="legt" x="82" y="672">API call</text>
+  <line x1="178" y1="668" x2="212" y2="668" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4"/><text class="legt" x="220" y="672">Return</text>
+  <line x1="320" y1="668" x2="354" y2="668" stroke="#64748B" stroke-width="2"/><text class="legt" x="362" y="672">Ledger write</text>
+  <line x1="500" y1="668" x2="534" y2="668" stroke="#D97706" stroke-width="2" stroke-dasharray="6 4"/><text class="legt" x="542" y="672">Partner call (PSP)</text>
+  <use xlink:href="#firstPartyBadge" x="726" y="660" width="17" height="18"/><text class="legt" x="750" y="672">Driftpay-built</text>
+  <rect x="892" y="661" width="18" height="15" rx="4" fill="#4E5B73"/><text class="legt" x="918" y="672">Third-party</text>
+</svg>

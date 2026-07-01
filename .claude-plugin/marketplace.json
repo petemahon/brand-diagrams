@@ -1,0 +1,14 @@
+{
+  "name": "petemahon-plugins",
+  "owner": { "name": "Peter Mahon" },
+  "metadata": {
+    "description": "Peter Mahon's Claude Code plugins."
+  },
+  "plugins": [
+    {
+      "name": "brand-diagrams",
+      "source": "./",
+      "description": "Brand-customized, layout-validated architecture diagrams (box-and-connector + sequence) from your technical doc + Mermaid sources, rendered cross-platform."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="680" viewBox="0 0 1040 680" font-family="Segoe UI, system-ui, sans-serif">
+  __DEFS__
+  <rect width="1040" height="680" fill="#F4F5FB"/>
+  <rect width="1040" height="6" fill="#5B5BD6"/>
+
+  <!-- masthead -->
+  <text class="conf" x="40" y="46">CONFIDENTIAL</text>
+  <text class="htitle" x="40" y="76">Driftpay — system architecture</text>
+  <text class="hsub" x="40" y="98">Money-movement platform: clients, ledger core, and settlement partners</text>
+  <g transform="translate(854,42)"><use xlink:href="#wmMark" width="28" height="28"/><text class="wm" x="36" y="20">driftpay</text></g>
+
+  <!-- ===== zone backgrounds ===== -->
+  <rect x="40"  y="128" width="240" height="206" rx="14" fill="#EBF1FA" stroke="#CCD9F0"/>
+  <rect x="320" y="128" width="680" height="206" rx="14" fill="#ECEBFB" stroke="#C9C7F0"/>
+  <rect x="40"  y="440" width="960" height="128" rx="14" fill="#F1ECFA" stroke="#DCCFEF"/>
+
+  <!-- ===== zone headers (two-rect trick) ===== -->
+  <g><rect x="40" y="128" width="240" height="32" rx="14" fill="#5E84C4"/><rect x="40" y="144" width="240" height="16" fill="#5E84C4"/>
+     <use xlink:href="#ic-user" x="56" y="135" width="16" height="16" style="color:#fff"/><text class="zttl" x="80" y="149" fill="#fff">CLIENTS</text></g>
+  <g><rect x="320" y="128" width="680" height="32" rx="14" fill="#5B5BD6"/><rect x="320" y="144" width="680" height="16" fill="#5B5BD6"/>
+     <use xlink:href="#ic-server" x="336" y="135" width="16" height="16" style="color:#fff"/><text class="zttl" x="360" y="149" fill="#fff">PLATFORM</text></g>
+  <g><rect x="40" y="440" width="960" height="32" rx="14" fill="#8A6BC9"/><rect x="40" y="456" width="960" height="16" fill="#8A6BC9"/>
+     <use xlink:href="#ic-database" x="56" y="447" width="16" height="16" style="color:#fff"/><text class="zttl" x="80" y="461" fill="#fff">DATA &amp; PARTNERS</text></g>
+
+  <!-- ===== client cards ===== -->
+  <g filter="url(#cardShadow)"><rect class="card" x="72" y="174" width="176" height="64" rx="10"/></g>
+  <use xlink:href="#ic-smartphone" x="88" y="192" width="22" height="22" style="color:#5B5BD6"/>
+  <text class="t" x="122" y="202">Merchant app</text><text class="s" x="122" y="220">iOS · Android SDK</text>
+
+  <g filter="url(#cardShadow)"><rect class="card" x="72" y="254" width="176" height="64" rx="10"/></g>
+  <use xlink:href="#ic-globe" x="88" y="272" width="22" height="22" style="color:#5B5BD6"/>
+  <text class="t" x="122" y="282">Web checkout</text><text class="s" x="122" y="300">Hosted fields</text>
+
+  <!-- ===== platform cards (single row) ===== -->
+  <!-- API gateway (third-party) -->
+  <g filter="url(#cardShadow)"><rect class="card" x="336" y="211" width="144" height="72" rx="10"/></g>
+  <use xlink:href="#ic-server" x="352" y="231" width="22" height="22" style="color:#5B5BD6"/>
+  <text class="t" x="384" y="241">API gateway</text><text class="s" x="384" y="259">TLS · WAF</text>
+
+  <!-- Payments orchestrator (Driftpay-built) -->
+  <g filter="url(#cardShadow)"><rect class="card" x="504" y="211" width="144" height="72" rx="10" stroke="#5B5BD6"/></g>
+  <rect x="504" y="211" width="4" height="72" rx="2" fill="#5B5BD6"/>
+  <use xlink:href="#firstPartyBadge" x="630" y="219" width="20" height="21"/>
+  <use xlink:href="#ic-route" x="520" y="231" width="22" height="22" style="color:#5B5BD6"/>
+  <text class="t" x="548" y="241">Orchestrator</text><text class="s" x="548" y="259">Payments routing</text>
+
+  <!-- Ledger engine (Driftpay-built) -->
+  <g filter="url(#cardShadow)"><rect class="card" x="672" y="211" width="144" height="72" rx="10" stroke="#5B5BD6"/></g>
+  <rect x="672" y="211" width="4" height="72" rx="2" fill="#5B5BD6"/>
+  <use xlink:href="#firstPartyBadge" x="798" y="219" width="20" height="21"/>
+  <use xlink:href="#ic-cpu" x="688" y="231" width="22" height="22" style="color:#5B5BD6"/>
+  <text class="t" x="716" y="241">Ledger engine</text><text class="s" x="716" y="259">Double-entry</text>
+
+  <!-- Fraud scoring (third-party vendor) -->
+  <g filter="url(#cardShadow)"><rect class="card" x="840" y="211" width="144" height="72" rx="10"/></g>
+  <use xlink:href="#ic-scan-search" x="856" y="231" width="22" height="22" style="color:#5B5BD6"/>
+  <text class="t" x="888" y="241">Fraud scoring</text><text class="s" x="888" y="259">Risk vendor</text>
+
+  <!-- ===== data &amp; partner cards ===== -->
+  <g filter="url(#cardShadow)"><rect class="card" x="338" y="486" width="140" height="64" rx="10"/></g>
+  <use xlink:href="#ic-credit-card" x="354" y="503" width="22" height="22" style="color:#5B5BD6"/>
+  <text class="t" x="386" y="513">PSP connector</text><text class="s" x="386" y="531">Card networks</text>
+
+  <g filter="url(#cardShadow)"><rect class="card" x="506" y="486" width="140" height="64" rx="10"/></g>
+  <use xlink:href="#ic-layers" x="522" y="503" width="22" height="22" style="color:#5B5BD6"/>
+  <text class="t" x="554" y="513">Event bus</text><text class="s" x="554" y="531">Kafka</text>
+
+  <g filter="url(#cardShadow)"><rect class="card" x="674" y="486" width="140" height="64" rx="10"/></g>
+  <use xlink:href="#ic-database" x="690" y="503" width="22" height="22" style="color:#5B5BD6"/>
+  <text class="t" x="722" y="513">Postgres</text><text class="s" x="722" y="531">Ledger store</text>
+
+  <g filter="url(#cardShadow)"><rect class="card" x="842" y="486" width="140" height="64" rx="10"/></g>
+  <use xlink:href="#ic-badge-check" x="858" y="503" width="22" height="22" style="color:#5B5BD6"/>
+  <text class="t" x="890" y="513">KYC provider</text><text class="s" x="890" y="531">Identity</text>
+
+  <!-- ===== connectors (drawn on top) ===== -->
+  <!-- clients -> gateway (clean) -->
+  <path d="M248 206 H296 V235 H336" fill="none" stroke="#16A34A" stroke-width="2" marker-end="url(#aGreen)"/>
+  <path d="M248 286 H304 V259 H336" fill="none" stroke="#16A34A" stroke-width="2" marker-end="url(#aGreen)"/>
+  <!-- orchestrator -> event bus (control) -->
+  <path d="M576 283 V486" fill="none" stroke="#0891B2" stroke-width="2" marker-end="url(#aCyan)"/>
+  <!-- orchestrator -> PSP (partner) -->
+  <path d="M540 283 V408 H408 V486" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aAmber)"/>
+  <!-- ledger <-> postgres (ledger read/write) -->
+  <path d="M744 283 V486" fill="none" stroke="#64748B" stroke-width="2" marker-start="url(#aSlateS)" marker-end="url(#aSlate)"/>
+  <!-- fraud -> KYC (partner) -->
+  <path d="M912 283 V486" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aAmber)"/>
+
+  <!-- connector labels -->
+  <g transform="translate(252,222)"><rect width="46" height="17" rx="8" fill="#fff" stroke="#DDE1EE"/><text class="clab" x="23" y="12" text-anchor="middle">clean</text></g>
+  <g transform="translate(430,392)"><rect width="56" height="17" rx="8" fill="#fff" stroke="#DDE1EE"/><text class="clab" x="28" y="12" text-anchor="middle">settle</text></g>
+
+  <!-- ===== legend ===== -->
+  <line x1="40"  y1="614" x2="74"  y2="614" stroke="#16A34A" stroke-width="2"/><text class="legt" x="82" y="618">Clean traffic</text>
+  <line x1="220" y1="614" x2="254" y2="614" stroke="#0891B2" stroke-width="2"/><text class="legt" x="262" y="618">Control / API</text>
+  <line x1="410" y1="614" x2="444" y2="614" stroke="#64748B" stroke-width="2" marker-start="url(#aSlateS)" marker-end="url(#aSlate)"/><text class="legt" x="452" y="618">Ledger read/write</text>
+  <line x1="640" y1="614" x2="674" y2="614" stroke="#D97706" stroke-width="2" stroke-dasharray="6 4"/><text class="legt" x="682" y="618">Partner / external</text>
+  <use xlink:href="#firstPartyBadge" x="850" y="606" width="17" height="18"/><text class="legt" x="874" y="618">Driftpay-built</text>
+</svg>
